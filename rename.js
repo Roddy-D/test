@@ -1,5 +1,5 @@
 /**
- * Sub-Store 节点重命名脚本（重写版）
+ * Sub-Store 节点重命名脚本
  * 修订日期：2026-12-12
  *
  * ───────────────────────────── 这个脚本做什么 ─────────────────────────────
@@ -263,8 +263,8 @@ const COUNTRY_TABLE = [
   C("MY", "Malaysia", "马来西亚", { en: "Malay|Kuala\\s*Lumpur|Penang", zh: "马来|馬來(?:西亞)?|吉隆坡|槟城|檳城" }),
   C("ID", "Indonesia", "印度尼西亚", { en: "Jakarta|Surabaya|Bali", zh: "印度尼西亞|印尼|雅加达|雅加達|泗水|巴厘|峇里" }),
   C("GB", "United Kingdom", "英国", {
-    en: "Great\\s*Britain|London|Manchester|Birmingham|Glasgow",
-    zh: `英國|${HUB}英|伦敦|倫敦|曼彻斯特|曼徹斯特|伯明翰|格拉斯哥`,
+    en: "(?:Great\\s*)?Britain|England|Scotland|Wales|Northern\\s*Ireland|London|Manchester|Birmingham|Glasgow|Edinburgh",
+    zh: `英國|${HUB}英|英格兰|英格蘭|苏格兰|蘇格蘭|威尔士|威爾士|北爱尔兰|北愛爾蘭|伦敦|倫敦|曼彻斯特|曼徹斯特|伯明翰|格拉斯哥|爱丁堡|愛丁堡`,
     ab: "UK",
   }),
   C("DE", "Germany", "德国", {
@@ -275,7 +275,7 @@ const COUNTRY_TABLE = [
   C("CH", "Switzerland", "瑞士", { en: "Z(?:ü|u)rich|Geneva", zh: "苏黎世|蘇黎世|日内瓦|日內瓦" }),
   C("TR", "Turkey", "土耳其", { en: "T(?:ü|u)rkiye|Istanbul|Ankara", zh: "伊斯坦布尔|伊斯坦堡|安卡拉" }),
   C("AU", "Australia", "澳大利亚", {
-    en: "Melbourne|Sydney|Brisbane|Perth",
+    en: "Melbourne|Sydney|Brisbane|Perth|New\\s*South\\s*Wales",
     zh: `澳大利亞|澳洲|土澳|${HUB}澳|墨尔本|墨爾本|悉尼|雪梨|布里斯班|布里斯本|珀斯`,
   }),
   C("NZ", "New Zealand", "新西兰", { en: "Auckland|Wellington", zh: "紐西蘭|奥克兰|奧克蘭|惠灵顿|威靈頓|惠靈頓" }),
